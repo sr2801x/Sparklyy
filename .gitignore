@@ -1,0 +1,40 @@
+# Python environments and generated files
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Secrets and local configuration
+.env
+.env.*
+!.env.example
+**/json_key/
+*-key.json
+*.pem
+*.p12
+
+# Generated databases, logs, and Spark output
+*.db
+*.sqlite
+*.sqlite3
+**/logs/
+spark-warehouse/
+metastore_db/
+derby.log
+
+# JavaScript dependencies and build output
+node_modules/
+dist/
+
+# Large local Spark dependencies (re-download or document these)
+**/jars/
+**/spark-jars/
+
+# OS files
+.DS_Store
+Thumbs.db
